@@ -1,6 +1,6 @@
 {
     "versao": 1,
-    "atualizado_em": "2026-12-06T02:38:52Z",
+    "atualizado_em": "2026-12-06T18:34:33Z",
     "fonte": "B3",
     "fundos": [
         {
@@ -5125,6 +5125,12 @@
             "peso_ifix": 0.353,
             "preco": 77.65,
             "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-12-04",
+                    "pagamento": "2026-12-14",
+                    "valor": 0.8
+                },
                 {
                     "tipo": "rendimento",
                     "data_com": "2026-11-06",
