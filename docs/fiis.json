@@ -1,13 +1,13 @@
 {
     "versao": 1,
-    "atualizado_em": "2026-12-07T23:38:24Z",
+    "atualizado_em": "2026-12-08T07:15:44Z",
     "fonte": "B3",
     "fundos": [
         {
             "ticker": "KNCR11",
             "isin": "BRKNCRCTF000",
             "nome": "FII KINEA RI",
-            "peso_ifix": 9.724,
+            "peso_ifix": 9.765,
             "preco": 102.44,
             "proventos": [
                 {
@@ -88,7 +88,7 @@
             "ticker": "KNIP11",
             "isin": "BRKNIPCTF001",
             "nome": "FII KINEA IP",
-            "peso_ifix": 5.069,
+            "peso_ifix": 5.036,
             "preco": 86.74,
             "proventos": [
                 {
@@ -169,7 +169,7 @@
             "ticker": "BTLG11",
             "isin": "BRBTLGCTF000",
             "nome": "FII BTLG",
-            "peso_ifix": 4.974,
+            "peso_ifix": 4.979,
             "preco": 96.8,
             "proventos": [
                 {
@@ -250,7 +250,7 @@
             "ticker": "HGLG11",
             "isin": "BRHGLGCTF004",
             "nome": "FII HGLG PAX",
-            "peso_ifix": 4.71,
+            "peso_ifix": 4.695,
             "preco": 142,
             "proventos": [
                 {
@@ -331,7 +331,7 @@
             "ticker": "XPML11",
             "isin": "BRXPMLCTF000",
             "nome": "FII XP MALLS",
-            "peso_ifix": 4.144,
+            "peso_ifix": 4.15,
             "preco": 89,
             "proventos": [
                 {
@@ -412,7 +412,7 @@
             "ticker": "MXRF11",
             "isin": "BRMXRFCTF008",
             "nome": "FII MAXI REN",
-            "peso_ifix": 3.594,
+            "peso_ifix": 3.598,
             "preco": 8.75,
             "proventos": [
                 {
@@ -493,7 +493,7 @@
             "ticker": "XPLG11",
             "isin": "BRXPLGCTF002",
             "nome": "FII XP LOG",
-            "peso_ifix": 3.287,
+            "peso_ifix": 3.303,
             "preco": 88.65,
             "proventos": [
                 {
@@ -574,7 +574,7 @@
             "ticker": "KNRI11",
             "isin": "BRKNRICTF007",
             "nome": "FII KINEA",
-            "peso_ifix": 3.029,
+            "peso_ifix": 3.07,
             "preco": 150.15,
             "proventos": [
                 {
@@ -655,7 +655,7 @@
             "ticker": "TRXF11",
             "isin": "BRTRXFCTF003",
             "nome": "FII TRX REAL",
-            "peso_ifix": 2.375,
+            "peso_ifix": 2.359,
             "preco": 52.11,
             "proventos": [
                 {
@@ -736,7 +736,7 @@
             "ticker": "VISC11",
             "isin": "BRVISCCTF005",
             "nome": "FII VINCI SC",
-            "peso_ifix": 2.076,
+            "peso_ifix": 2.09,
             "preco": 100,
             "proventos": [
                 {
@@ -814,91 +814,10 @@
             ]
         },
         {
-            "ticker": "KNHY11",
-            "isin": "BRKNHYCTF005",
-            "nome": "FII KINEA HY",
-            "peso_ifix": 2.043,
-            "preco": 90.37,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-11",
-                    "valor": 1.05
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-13",
-                    "valor": 0.86
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-14",
-                    "valor": 0.7
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-14",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-13",
-                    "valor": 1.2
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-13",
-                    "valor": 1.2
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-12",
-                    "valor": 1.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-14",
-                    "valor": 1.15
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-14",
-                    "valor": 1.1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-12",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-12",
-                    "valor": 0.96
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-14",
-                    "valor": 1
-                }
-            ]
-        },
-        {
             "ticker": "HGRU11",
             "isin": "BRHGRUCTF002",
             "nome": "FII HGRU PAX",
-            "peso_ifix": 2.039,
+            "peso_ifix": 2.053,
             "preco": 114,
             "proventos": [
                 {
@@ -976,10 +895,91 @@
             ]
         },
         {
+            "ticker": "KNHY11",
+            "isin": "BRKNHYCTF005",
+            "nome": "FII KINEA HY",
+            "peso_ifix": 2.042,
+            "preco": 90.37,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-11",
+                    "valor": 1.05
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-13",
+                    "valor": 0.86
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-14",
+                    "valor": 0.7
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-14",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-13",
+                    "valor": 1.2
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-13",
+                    "valor": 1.2
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-12",
+                    "valor": 1.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-14",
+                    "valor": 1.15
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-14",
+                    "valor": 1.1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-12",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-12",
+                    "valor": 0.96
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-14",
+                    "valor": 1
+                }
+            ]
+        },
+        {
             "ticker": "GGRC11",
             "isin": "BRGGRCCTF002",
             "nome": "FII GGR ZAG",
-            "peso_ifix": 2.023,
+            "peso_ifix": 2.033,
             "preco": 8.1,
             "proventos": [
                 {
@@ -1060,7 +1060,7 @@
             "ticker": "HGBS11",
             "isin": "BRHGBSCTF000",
             "nome": "FII HEDGEBS",
-            "peso_ifix": 1.842,
+            "peso_ifix": 1.861,
             "preco": 17.78,
             "proventos": [
                 {
@@ -1141,7 +1141,7 @@
             "ticker": "CPTS11",
             "isin": "BRCPTSCTF004",
             "nome": "FII CAPI SEC",
-            "peso_ifix": 1.822,
+            "peso_ifix": 1.816,
             "preco": 6.89,
             "proventos": [
                 {
@@ -1222,7 +1222,7 @@
             "ticker": "KNUQ11",
             "isin": "BRKNUQCTF004",
             "nome": "FII KINEA UN",
-            "peso_ifix": 1.747,
+            "peso_ifix": 1.749,
             "preco": 96.55,
             "proventos": [
                 {
@@ -1303,7 +1303,7 @@
             "ticker": "GARE11",
             "isin": "BRGARECTF001",
             "nome": "FII GUARDIAN",
-            "peso_ifix": 1.673,
+            "peso_ifix": 1.675,
             "preco": 7.99,
             "proventos": [
                 {
@@ -1381,91 +1381,10 @@
             ]
         },
         {
-            "ticker": "IRIM11",
-            "isin": "BRIRIMCTF003",
-            "nome": "FII IRIM",
-            "peso_ifix": 1.528,
-            "preco": 58.26,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-11",
-                    "pagamento": "2026-11-18",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-09",
-                    "pagamento": "2026-10-19",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-10",
-                    "pagamento": "2026-09-17",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-11",
-                    "pagamento": "2026-08-18",
-                    "valor": 0.77
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-09",
-                    "pagamento": "2026-07-16",
-                    "valor": 1.18
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-10",
-                    "pagamento": "2026-06-17",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-12",
-                    "pagamento": "2026-05-19",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-10",
-                    "pagamento": "2026-04-17",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-10",
-                    "pagamento": "2026-03-17",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-10",
-                    "pagamento": "2026-02-19",
-                    "valor": 0.69
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-12",
-                    "pagamento": "2026-01-19",
-                    "valor": 0.89
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-09",
-                    "pagamento": "2025-12-16",
-                    "valor": 0.84
-                }
-            ]
-        },
-        {
             "ticker": "KNSC11",
             "isin": "BRKNSCCTF008",
             "nome": "FII KINEA SC",
-            "peso_ifix": 1.506,
+            "peso_ifix": 1.501,
             "preco": 8.34,
             "proventos": [
                 {
@@ -1543,10 +1462,91 @@
             ]
         },
         {
+            "ticker": "IRIM11",
+            "isin": "BRIRIMCTF003",
+            "nome": "FII IRIM",
+            "peso_ifix": 1.488,
+            "preco": 58.26,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-11",
+                    "pagamento": "2026-11-18",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-09",
+                    "pagamento": "2026-10-19",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-10",
+                    "pagamento": "2026-09-17",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-11",
+                    "pagamento": "2026-08-18",
+                    "valor": 0.77
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-09",
+                    "pagamento": "2026-07-16",
+                    "valor": 1.18
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-10",
+                    "pagamento": "2026-06-17",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-12",
+                    "pagamento": "2026-05-19",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-10",
+                    "pagamento": "2026-04-17",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-10",
+                    "pagamento": "2026-03-17",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-10",
+                    "pagamento": "2026-02-19",
+                    "valor": 0.69
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-12",
+                    "pagamento": "2026-01-19",
+                    "valor": 0.89
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-09",
+                    "pagamento": "2025-12-16",
+                    "valor": 0.84
+                }
+            ]
+        },
+        {
             "ticker": "BRCO11",
             "isin": "BRBRCOCTF007",
             "nome": "FII BRESCO",
-            "peso_ifix": 1.377,
+            "peso_ifix": 1.385,
             "preco": 106,
             "proventos": [
                 {
@@ -1627,7 +1627,7 @@
             "ticker": "RECR11",
             "isin": "BRRECRCTF004",
             "nome": "FII REC RECE",
-            "peso_ifix": 1.337,
+            "peso_ifix": 1.328,
             "preco": 70.22,
             "proventos": [
                 {
@@ -1705,91 +1705,10 @@
             ]
         },
         {
-            "ticker": "KNHF11",
-            "isin": "BRKNHFCTF004",
-            "nome": "FII KINEA HF",
-            "peso_ifix": 1.216,
-            "preco": 85.35,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-10",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-12",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-13",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-11",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-12",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-10",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-11",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-13",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-13",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-11",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-11",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-13",
-                    "valor": 1
-                }
-            ]
-        },
-        {
             "ticker": "HSML11",
             "isin": "BRHSMLCTF007",
             "nome": "FII HSI MALL",
-            "peso_ifix": 1.202,
+            "peso_ifix": 1.223,
             "preco": 79.07,
             "proventos": [
                 {
@@ -1867,10 +1786,91 @@
             ]
         },
         {
+            "ticker": "KNHF11",
+            "isin": "BRKNHFCTF004",
+            "nome": "FII KINEA HF",
+            "peso_ifix": 1.217,
+            "preco": 85.35,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-10",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-12",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-13",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-11",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-12",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-10",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-11",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-13",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-13",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-11",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-11",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-13",
+                    "valor": 1
+                }
+            ]
+        },
+        {
             "ticker": "PVBI11",
             "isin": "BRPVBICTF003",
             "nome": "FII PVBI VBI",
-            "peso_ifix": 1.197,
+            "peso_ifix": 1.2,
             "preco": 61,
             "proventos": [
                 {
@@ -1951,7 +1951,7 @@
             "ticker": "BTHF11",
             "isin": "BRBTHFCTF000",
             "nome": "FII BTHF",
-            "peso_ifix": 1.194,
+            "peso_ifix": 1.173,
             "preco": 7.96,
             "proventos": [
                 {
@@ -2032,7 +2032,7 @@
             "ticker": "LVBI11",
             "isin": "BRLVBICTF002",
             "nome": "FII LVBI VBI",
-            "peso_ifix": 1.194,
+            "peso_ifix": 1.172,
             "preco": 100.32,
             "proventos": [
                 {
@@ -2113,7 +2113,7 @@
             "ticker": "ALZR11",
             "isin": "BRALZRCTF006",
             "nome": "FII ALIANZA",
-            "peso_ifix": 1.17,
+            "peso_ifix": 1.168,
             "preco": 9.79,
             "proventos": [
                 {
@@ -2194,7 +2194,7 @@
             "ticker": "MCCI11",
             "isin": "BRMCCICTF008",
             "nome": "FII MAUA",
-            "peso_ifix": 1.109,
+            "peso_ifix": 1.108,
             "preco": 90.1,
             "proventos": [
                 {
@@ -2272,91 +2272,10 @@
             ]
         },
         {
-            "ticker": "PMLL11",
-            "isin": "BRPMLLCTF005",
-            "nome": "FII PMLL PAX",
-            "peso_ifix": 0.983,
-            "preco": 96.07,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-14",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-16",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-15",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-15",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-14",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-14",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-15",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-15",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-15",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-13",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-13",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.86
-                }
-            ]
-        },
-        {
             "ticker": "HGCR11",
             "isin": "BRHGCRCTF000",
             "nome": "FII HGCR PAX",
-            "peso_ifix": 0.981,
+            "peso_ifix": 0.98,
             "preco": 87.67,
             "proventos": [
                 {
@@ -2434,10 +2353,91 @@
             ]
         },
         {
+            "ticker": "PMLL11",
+            "isin": "BRPMLLCTF005",
+            "nome": "FII PMLL PAX",
+            "peso_ifix": 0.974,
+            "preco": 96.07,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-14",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-16",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-15",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-15",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-14",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-14",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-15",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-15",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-15",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-13",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-13",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.86
+                }
+            ]
+        },
+        {
             "ticker": "VILG11",
             "isin": "BRVILGCTF001",
             "nome": "FII VINCI LG",
-            "peso_ifix": 0.97,
+            "peso_ifix": 0.973,
             "preco": 89.47,
             "proventos": [
                 {
@@ -2515,10 +2515,91 @@
             ]
         },
         {
+            "ticker": "RZTR11",
+            "isin": "BRRZTRCTF003",
+            "nome": "FII RIZA TX",
+            "peso_ifix": 0.939,
+            "preco": 68.69,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-07",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-09",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-07",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-08",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-07",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-07",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-08",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-08",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-08",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-06",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-06",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-08",
+                    "valor": 1
+                }
+            ]
+        },
+        {
             "ticker": "TVRI11",
             "isin": "BRTVRICTF001",
             "nome": "FII TIVIO RI",
-            "peso_ifix": 0.94,
+            "peso_ifix": 0.936,
             "preco": 81.12,
             "proventos": [
                 {
@@ -2599,7 +2680,7 @@
             "ticker": "HGRE11",
             "isin": "BRHGRECTF006",
             "nome": "FII HGRE PAX",
-            "peso_ifix": 0.932,
+            "peso_ifix": 0.933,
             "preco": 108.86,
             "proventos": [
                 {
@@ -2680,7 +2761,7 @@
             "ticker": "HFOF11",
             "isin": "BRHFOFCTF002",
             "nome": "FII HTOPFOF3",
-            "peso_ifix": 0.928,
+            "peso_ifix": 0.912,
             "preco": 5.57,
             "proventos": [
                 {
@@ -2758,91 +2839,10 @@
             ]
         },
         {
-            "ticker": "RZTR11",
-            "isin": "BRRZTRCTF003",
-            "nome": "FII RIZA TX",
-            "peso_ifix": 0.927,
-            "preco": 68.69,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-07",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-09",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-07",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-08",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-07",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-07",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-08",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-08",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-08",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-06",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-06",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-08",
-                    "valor": 1
-                }
-            ]
-        },
-        {
             "ticker": "RBVA11",
             "isin": "BRRBVACTF006",
             "nome": "FII RIOB VA",
-            "peso_ifix": 0.906,
+            "peso_ifix": 0.908,
             "preco": 7.58,
             "proventos": [
                 {
@@ -2923,7 +2923,7 @@
             "ticker": "VGIR11",
             "isin": "BRVGIRCTF008",
             "nome": "FII VALREIII",
-            "peso_ifix": 0.902,
+            "peso_ifix": 0.905,
             "preco": 8.54,
             "proventos": [
                 {
@@ -3004,7 +3004,7 @@
             "ticker": "JSRE11",
             "isin": "BRJSRECTF007",
             "nome": "FII JS REAL",
-            "peso_ifix": 0.875,
+            "peso_ifix": 0.882,
             "preco": 58.6,
             "proventos": [
                 {
@@ -3085,7 +3085,7 @@
             "ticker": "CPSH11",
             "isin": "BRCPSHCTF017",
             "nome": "FII CPSH",
-            "peso_ifix": 0.849,
+            "peso_ifix": 0.839,
             "preco": 9.4,
             "proventos": [
                 {
@@ -3166,7 +3166,7 @@
             "ticker": "PCIP11",
             "isin": "BRPCIPCTF003",
             "nome": "FII PCIP PAX",
-            "peso_ifix": 0.798,
+            "peso_ifix": 0.795,
             "preco": 64.46,
             "proventos": [
                 {
@@ -3247,7 +3247,7 @@
             "ticker": "BRCR11",
             "isin": "BRBRCRCTF000",
             "nome": "FII BC FUND",
-            "peso_ifix": 0.765,
+            "peso_ifix": 0.761,
             "preco": 39.79,
             "proventos": [
                 {
@@ -3328,7 +3328,7 @@
             "ticker": "VRTA11",
             "isin": "BRVRTACTF008",
             "nome": "FII FATOR VE",
-            "peso_ifix": 0.721,
+            "peso_ifix": 0.717,
             "preco": 63.41,
             "proventos": [
                 {
@@ -3406,91 +3406,10 @@
             ]
         },
         {
-            "ticker": "HSLG11",
-            "isin": "BRHSLGCTF009",
-            "nome": "FII HSI LOG",
-            "peso_ifix": 0.7,
-            "preco": 76,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-14",
-                    "valor": 0.65
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-16",
-                    "valor": 0.65
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-15",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-15",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-14",
-                    "valor": 0.75
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-15",
-                    "valor": 0.74
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-15",
-                    "valor": 0.74
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-15",
-                    "valor": 0.73
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-15",
-                    "valor": 0.72
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-13",
-                    "valor": 0.72
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-13",
-                    "valor": 0.72
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.72
-                }
-            ]
-        },
-        {
             "ticker": "RBRY11",
             "isin": "BRRBRYCTF004",
             "nome": "FII RBRY PAX",
-            "peso_ifix": 0.696,
+            "peso_ifix": 0.704,
             "preco": 76.01,
             "proventos": [
                 {
@@ -3568,10 +3487,91 @@
             ]
         },
         {
+            "ticker": "HSLG11",
+            "isin": "BRHSLGCTF009",
+            "nome": "FII HSI LOG",
+            "peso_ifix": 0.697,
+            "preco": 76,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-14",
+                    "valor": 0.65
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-16",
+                    "valor": 0.65
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-15",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-15",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-14",
+                    "valor": 0.75
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-15",
+                    "valor": 0.74
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-15",
+                    "valor": 0.74
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-15",
+                    "valor": 0.73
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-15",
+                    "valor": 0.72
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-13",
+                    "valor": 0.72
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-13",
+                    "valor": 0.72
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.72
+                }
+            ]
+        },
+        {
             "ticker": "RBRX11",
             "isin": "BRRBRXCTF006",
             "nome": "FII RBRX PAX",
-            "peso_ifix": 0.688,
+            "peso_ifix": 0.678,
             "preco": 6.39,
             "proventos": [
                 {
@@ -3652,7 +3652,7 @@
             "ticker": "GTWR11",
             "isin": "BRGTWRCTF003",
             "nome": "FII G TOWERS",
-            "peso_ifix": 0.658,
+            "peso_ifix": 0.654,
             "preco": 75.21,
             "proventos": [
                 {
@@ -3733,7 +3733,7 @@
             "ticker": "PSEC11",
             "isin": "BRPSECCTF006",
             "nome": "FII PSEC PAX",
-            "peso_ifix": 0.612,
+            "peso_ifix": 0.605,
             "preco": 45.4,
             "proventos": [
                 {
@@ -3814,7 +3814,7 @@
             "ticker": "BTCI11",
             "isin": "BRBTCICTF005",
             "nome": "FII BTG CRI",
-            "peso_ifix": 0.577,
+            "peso_ifix": 0.57,
             "preco": 7.99,
             "proventos": [
                 {
@@ -3895,7 +3895,7 @@
             "ticker": "SNEL11",
             "isin": "BRSNELCTF010",
             "nome": "FII SUNO EL",
-            "peso_ifix": 0.556,
+            "peso_ifix": 0.555,
             "preco": 6.92,
             "proventos": [
                 {
@@ -3976,7 +3976,7 @@
             "ticker": "VGIP11",
             "isin": "BRVGIPCTF002",
             "nome": "FII VALORAIP",
-            "peso_ifix": 0.543,
+            "peso_ifix": 0.544,
             "preco": 63.6,
             "proventos": [
                 {
@@ -4138,7 +4138,7 @@
             "ticker": "GZIT11",
             "isin": "BRGZITCTF005",
             "nome": "FII GAZIT",
-            "peso_ifix": 0.517,
+            "peso_ifix": 0.518,
             "preco": 32.73,
             "proventos": [
                 {
@@ -4231,7 +4231,7 @@
             "ticker": "TGAR11",
             "isin": "BRTGARCTF009",
             "nome": "FII TG ATIVO",
-            "peso_ifix": 0.508,
+            "peso_ifix": 0.51,
             "preco": 29.84,
             "proventos": [
                 {
@@ -4312,7 +4312,7 @@
             "ticker": "VGHF11",
             "isin": "BRVGHFCTF005",
             "nome": "FII VALOR HE",
-            "peso_ifix": 0.477,
+            "peso_ifix": 0.481,
             "preco": 4.03,
             "proventos": [
                 {
@@ -4390,91 +4390,10 @@
             ]
         },
         {
-            "ticker": "XPCI11",
-            "isin": "BRXPCICTF007",
-            "nome": "FII XP CRED",
-            "peso_ifix": 0.465,
-            "preco": 73.82,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-14",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-16",
-                    "valor": 0.82
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-15",
-                    "valor": 0.82
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-15",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-14",
-                    "valor": 0.93
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-14",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-15",
-                    "valor": 0.93
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-15",
-                    "valor": 0.9
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-15",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-13",
-                    "valor": 0.85
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-13",
-                    "valor": 0.88
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.88
-                }
-            ]
-        },
-        {
             "ticker": "BPML11",
             "isin": "BRBPMLCTF006",
             "nome": "FII BTG SHOP",
-            "peso_ifix": 0.46,
+            "peso_ifix": 0.48,
             "preco": 89,
             "proventos": [
                 {
@@ -4552,10 +4471,91 @@
             ]
         },
         {
+            "ticker": "XPCI11",
+            "isin": "BRXPCICTF007",
+            "nome": "FII XP CRED",
+            "peso_ifix": 0.466,
+            "preco": 73.82,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-14",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-16",
+                    "valor": 0.82
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-15",
+                    "valor": 0.82
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-15",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-14",
+                    "valor": 0.93
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-14",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-15",
+                    "valor": 0.93
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-15",
+                    "valor": 0.9
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-15",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-13",
+                    "valor": 0.85
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-13",
+                    "valor": 0.88
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.88
+                }
+            ]
+        },
+        {
             "ticker": "KORE11",
             "isin": "BRKORECTF012",
             "nome": "FII KORE",
-            "peso_ifix": 0.447,
+            "peso_ifix": 0.435,
             "preco": 62.37,
             "proventos": [
                 {
@@ -4636,7 +4636,7 @@
             "ticker": "RZAK11",
             "isin": "BRRZAKCTF008",
             "nome": "FII RIZA AKN",
-            "peso_ifix": 0.433,
+            "peso_ifix": 0.434,
             "preco": 67.97,
             "proventos": [
                 {
@@ -4717,7 +4717,7 @@
             "ticker": "RBRP11",
             "isin": "BRRBRPCTF002",
             "nome": "FII RBRP PAX",
-            "peso_ifix": 0.428,
+            "peso_ifix": 0.427,
             "preco": 48.71,
             "proventos": [
                 {
@@ -4795,91 +4795,10 @@
             ]
         },
         {
-            "ticker": "BBIG11",
-            "isin": "BRBBIGCTF004",
-            "nome": "FII BBIG",
-            "peso_ifix": 0.374,
-            "preco": 5.15,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-15",
-                    "valor": 0.04
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-13",
-                    "valor": 0.04
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-15",
-                    "valor": 0.03
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-15",
-                    "valor": 0.03
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-14",
-                    "valor": 0.03
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-15",
-                    "valor": 0.02
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-15",
-                    "valor": 0.07
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-15",
-                    "valor": 0.07
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-15",
-                    "valor": 0.07
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-16",
-                    "valor": 0.07
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-18",
-                    "valor": 0.085
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.085
-                }
-            ]
-        },
-        {
             "ticker": "KFOF11",
             "isin": "BRKFOFCTF006",
             "nome": "FII KINEAFOF",
-            "peso_ifix": 0.369,
+            "peso_ifix": 0.372,
             "preco": 73.18,
             "proventos": [
                 {
@@ -4957,10 +4876,91 @@
             ]
         },
         {
+            "ticker": "BBIG11",
+            "isin": "BRBBIGCTF004",
+            "nome": "FII BBIG",
+            "peso_ifix": 0.37,
+            "preco": 5.15,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-15",
+                    "valor": 0.04
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-13",
+                    "valor": 0.04
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-15",
+                    "valor": 0.03
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-15",
+                    "valor": 0.03
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-14",
+                    "valor": 0.03
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-15",
+                    "valor": 0.02
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-15",
+                    "valor": 0.07
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-15",
+                    "valor": 0.07
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-15",
+                    "valor": 0.07
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-16",
+                    "valor": 0.07
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-18",
+                    "valor": 0.085
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.085
+                }
+            ]
+        },
+        {
             "ticker": "JSAF11",
             "isin": "BRJSAFCTF000",
             "nome": "FII JS A FIN",
-            "peso_ifix": 0.364,
+            "peso_ifix": 0.36,
             "preco": 6.4,
             "proventos": [
                 {
@@ -5041,7 +5041,7 @@
             "ticker": "AFHI11",
             "isin": "BRAFHICTF005",
             "nome": "FII AFHI CRI",
-            "peso_ifix": 0.358,
+            "peso_ifix": 0.357,
             "preco": 93.1,
             "proventos": [
                 {
@@ -5119,172 +5119,10 @@
             ]
         },
         {
-            "ticker": "FATN11",
-            "isin": "BRFATNCTF000",
-            "nome": "FII ATHENA I",
-            "peso_ifix": 0.353,
-            "preco": 76.37,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-12-04",
-                    "pagamento": "2026-12-14",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-06",
-                    "pagamento": "2026-11-16",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-06",
-                    "pagamento": "2026-10-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-04",
-                    "pagamento": "2026-09-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-06",
-                    "pagamento": "2026-08-14",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-06",
-                    "pagamento": "2026-07-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-05",
-                    "pagamento": "2026-06-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-07",
-                    "pagamento": "2026-05-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-07",
-                    "pagamento": "2026-04-15",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-05",
-                    "pagamento": "2026-03-13",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-05",
-                    "pagamento": "2026-02-13",
-                    "valor": 0.8
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-07",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.8
-                }
-            ]
-        },
-        {
-            "ticker": "HABT11",
-            "isin": "BRHABTCTF001",
-            "nome": "FII HABIT II",
-            "peso_ifix": 0.353,
-            "preco": 59.78,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-11",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-12",
-                    "valor": 0.92
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-09",
-                    "valor": 0.92
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-11",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-12",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-10",
-                    "valor": 0.97
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-12",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-12",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-14",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-12",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-12",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-12",
-                    "valor": 0.95
-                }
-            ]
-        },
-        {
             "ticker": "RCRB11",
             "isin": "BRRCRBCTF000",
             "nome": "FII RIOB RC",
-            "peso_ifix": 0.346,
+            "peso_ifix": 0.356,
             "preco": 132.99,
             "proventos": [
                 {
@@ -5362,10 +5200,172 @@
             ]
         },
         {
+            "ticker": "HABT11",
+            "isin": "BRHABTCTF001",
+            "nome": "FII HABIT II",
+            "peso_ifix": 0.352,
+            "preco": 59.78,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-11",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-12",
+                    "valor": 0.92
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-09",
+                    "valor": 0.92
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-11",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-12",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-10",
+                    "valor": 0.97
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-12",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-12",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-14",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-12",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-12",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-12",
+                    "valor": 0.95
+                }
+            ]
+        },
+        {
+            "ticker": "FATN11",
+            "isin": "BRFATNCTF000",
+            "nome": "FII ATHENA I",
+            "peso_ifix": 0.351,
+            "preco": 76.37,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-12-04",
+                    "pagamento": "2026-12-14",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-06",
+                    "pagamento": "2026-11-16",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-06",
+                    "pagamento": "2026-10-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-04",
+                    "pagamento": "2026-09-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-06",
+                    "pagamento": "2026-08-14",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-06",
+                    "pagamento": "2026-07-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-05",
+                    "pagamento": "2026-06-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-07",
+                    "pagamento": "2026-05-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-07",
+                    "pagamento": "2026-04-15",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-05",
+                    "pagamento": "2026-03-13",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-05",
+                    "pagamento": "2026-02-13",
+                    "valor": 0.8
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-07",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.8
+                }
+            ]
+        },
+        {
             "ticker": "RBRL11",
             "isin": "BRRBRLCTF001",
             "nome": "FII RBRL PAX",
-            "peso_ifix": 0.336,
+            "peso_ifix": 0.339,
             "preco": 70,
             "proventos": [
                 {
@@ -5452,7 +5452,7 @@
             "ticker": "ITRI11",
             "isin": "BRITRICTF008",
             "nome": "FII ITRI",
-            "peso_ifix": 0.306,
+            "peso_ifix": 0.308,
             "preco": 68.03,
             "proventos": [
                 {
@@ -5614,7 +5614,7 @@
             "ticker": "CLIN11",
             "isin": "BRCLINCTF007",
             "nome": "FII CLAVE IN",
-            "peso_ifix": 0.261,
+            "peso_ifix": 0.26,
             "preco": 82.69,
             "proventos": [
                 {
@@ -5695,7 +5695,7 @@
             "ticker": "TEPP11",
             "isin": "BRTEPPCTF006",
             "nome": "FII TEL PROP",
-            "peso_ifix": 0.257,
+            "peso_ifix": 0.259,
             "preco": 6.65,
             "proventos": [
                 {
@@ -5769,6 +5769,87 @@
                     "data_com": "2025-12-30",
                     "pagamento": "2026-01-15",
                     "valor": 0.075
+                }
+            ]
+        },
+        {
+            "ticker": "SNCI11",
+            "isin": "BRSNCICTF002",
+            "nome": "FII SUNO CRI",
+            "peso_ifix": 0.241,
+            "preco": 79,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-13",
+                    "pagamento": "2026-11-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-15",
+                    "pagamento": "2026-10-23",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-15",
+                    "pagamento": "2026-09-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-14",
+                    "pagamento": "2026-08-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-15",
+                    "pagamento": "2026-07-24",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-15",
+                    "pagamento": "2026-06-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-15",
+                    "pagamento": "2026-05-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-15",
+                    "pagamento": "2026-04-24",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-13",
+                    "pagamento": "2026-03-25",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-13",
+                    "pagamento": "2026-02-24",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-15",
+                    "pagamento": "2026-01-23",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-15",
+                    "pagamento": "2025-12-23",
+                    "valor": 1
                 }
             ]
         },
@@ -5854,168 +5935,6 @@
             ]
         },
         {
-            "ticker": "RZAT11",
-            "isin": "BRRZATCTF009",
-            "nome": "FII ARCTIUM",
-            "peso_ifix": 0.238,
-            "preco": 75.8,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-16",
-                    "pagamento": "2026-11-24",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-15",
-                    "pagamento": "2026-10-22",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-15",
-                    "pagamento": "2026-09-22",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-14",
-                    "pagamento": "2026-08-21",
-                    "valor": 1.05
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-14",
-                    "pagamento": "2026-07-21",
-                    "valor": 1.7
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-15",
-                    "pagamento": "2026-06-22",
-                    "valor": 1.7
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-15",
-                    "pagamento": "2026-05-22",
-                    "valor": 1.7
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-15",
-                    "pagamento": "2026-04-23",
-                    "valor": 1.4
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-13",
-                    "pagamento": "2026-03-20",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-13",
-                    "pagamento": "2026-02-24",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-15",
-                    "pagamento": "2026-01-22",
-                    "valor": 0.95
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-12",
-                    "pagamento": "2025-12-19",
-                    "valor": 0.85
-                }
-            ]
-        },
-        {
-            "ticker": "SNCI11",
-            "isin": "BRSNCICTF002",
-            "nome": "FII SUNO CRI",
-            "peso_ifix": 0.238,
-            "preco": 79,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-13",
-                    "pagamento": "2026-11-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-15",
-                    "pagamento": "2026-10-23",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-15",
-                    "pagamento": "2026-09-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-14",
-                    "pagamento": "2026-08-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-15",
-                    "pagamento": "2026-07-24",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-15",
-                    "pagamento": "2026-06-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-15",
-                    "pagamento": "2026-05-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-15",
-                    "pagamento": "2026-04-24",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-13",
-                    "pagamento": "2026-03-25",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-13",
-                    "pagamento": "2026-02-24",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-15",
-                    "pagamento": "2026-01-23",
-                    "valor": 1
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-15",
-                    "pagamento": "2025-12-23",
-                    "valor": 1
-                }
-            ]
-        },
-        {
             "ticker": "VINO11",
             "isin": "BRVINOCTF001",
             "nome": "FII VINCI OF",
@@ -6093,6 +6012,87 @@
                     "data_com": "2025-12-30",
                     "pagamento": "2026-01-15",
                     "valor": 0.05
+                }
+            ]
+        },
+        {
+            "ticker": "RZAT11",
+            "isin": "BRRZATCTF009",
+            "nome": "FII ARCTIUM",
+            "peso_ifix": 0.233,
+            "preco": 75.8,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-16",
+                    "pagamento": "2026-11-24",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-15",
+                    "pagamento": "2026-10-22",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-15",
+                    "pagamento": "2026-09-22",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-14",
+                    "pagamento": "2026-08-21",
+                    "valor": 1.05
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-14",
+                    "pagamento": "2026-07-21",
+                    "valor": 1.7
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-15",
+                    "pagamento": "2026-06-22",
+                    "valor": 1.7
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-15",
+                    "pagamento": "2026-05-22",
+                    "valor": 1.7
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-15",
+                    "pagamento": "2026-04-23",
+                    "valor": 1.4
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-13",
+                    "pagamento": "2026-03-20",
+                    "valor": 1
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-13",
+                    "pagamento": "2026-02-24",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-15",
+                    "pagamento": "2026-01-22",
+                    "valor": 0.95
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-12",
+                    "pagamento": "2025-12-19",
+                    "valor": 0.85
                 }
             ]
         },
@@ -6181,7 +6181,7 @@
             "ticker": "ICRI11",
             "isin": "BRICRICTF004",
             "nome": "FII CI IPCA",
-            "peso_ifix": 0.228,
+            "peso_ifix": 0.225,
             "preco": 80.45,
             "proventos": [
                 {
@@ -6262,7 +6262,7 @@
             "ticker": "MANA11",
             "isin": "BRMANACTF006",
             "nome": "FII MANATI",
-            "peso_ifix": 0.22,
+            "peso_ifix": 0.218,
             "preco": 8.02,
             "proventos": [
                 {
@@ -6343,7 +6343,7 @@
             "ticker": "CYCR11",
             "isin": "BRCYCRCTF004",
             "nome": "FII CYRELA",
-            "peso_ifix": 0.215,
+            "peso_ifix": 0.214,
             "preco": 8.06,
             "proventos": [
                 {
@@ -6424,7 +6424,7 @@
             "ticker": "PORD11",
             "isin": "BRPORDCTF005",
             "nome": "FII POLO CRI",
-            "peso_ifix": 0.206,
+            "peso_ifix": 0.205,
             "preco": 7.57,
             "proventos": [
                 {
@@ -6505,7 +6505,7 @@
             "ticker": "KCRE11",
             "isin": "BRKCRECTF009",
             "nome": "FII KINEA CR",
-            "peso_ifix": 0.204,
+            "peso_ifix": 0.203,
             "preco": 7.76,
             "proventos": [
                 {
@@ -6667,7 +6667,7 @@
             "ticker": "XPSF11",
             "isin": "BRXPSFCTF009",
             "nome": "FII XP SELEC",
-            "peso_ifix": 0.185,
+            "peso_ifix": 0.187,
             "preco": 6.01,
             "proventos": [
                 {
@@ -6748,7 +6748,7 @@
             "ticker": "WHGR11",
             "isin": "BRWHGRCTF008",
             "nome": "FII WHG REAL",
-            "peso_ifix": 0.177,
+            "peso_ifix": 0.182,
             "preco": 8.12,
             "proventos": [
                 {
@@ -6910,7 +6910,7 @@
             "ticker": "HCTR11",
             "isin": "BRHCTRCTF003",
             "nome": "FII HECTARE",
-            "peso_ifix": 0.147,
+            "peso_ifix": 0.146,
             "preco": 9.32,
             "proventos": [
                 {
@@ -6991,7 +6991,7 @@
             "ticker": "DEVA11",
             "isin": "BRDEVACTF000",
             "nome": "FII DEVANT",
-            "peso_ifix": 0.143,
+            "peso_ifix": 0.14,
             "preco": 14,
             "proventos": [
                 {
@@ -7065,87 +7065,6 @@
                     "data_com": "2025-12-05",
                     "pagamento": "2025-12-12",
                     "valor": 0.44
-                }
-            ]
-        },
-        {
-            "ticker": "URPR11",
-            "isin": "BRURPRCTF002",
-            "nome": "FII URCA REN",
-            "peso_ifix": 0.135,
-            "preco": 15.77,
-            "proventos": [
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-11-30",
-                    "pagamento": "2026-12-14",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-10-30",
-                    "pagamento": "2026-11-16",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-09-30",
-                    "pagamento": "2026-10-15",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-08-31",
-                    "pagamento": "2026-09-15",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-07-31",
-                    "pagamento": "2026-08-14",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-06-30",
-                    "pagamento": "2026-07-14",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-05-29",
-                    "pagamento": "2026-06-15",
-                    "valor": 0.29
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-04-30",
-                    "pagamento": "2026-05-15",
-                    "valor": 0.3
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-03-31",
-                    "pagamento": "2026-04-15",
-                    "valor": 0.35
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-02-27",
-                    "pagamento": "2026-03-13",
-                    "valor": 0.35
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2026-01-30",
-                    "pagamento": "2026-02-13",
-                    "valor": 0.35
-                },
-                {
-                    "tipo": "rendimento",
-                    "data_com": "2025-12-30",
-                    "pagamento": "2026-01-15",
-                    "valor": 0.35
                 }
             ]
         },
@@ -7231,10 +7150,91 @@
             ]
         },
         {
+            "ticker": "URPR11",
+            "isin": "BRURPRCTF002",
+            "nome": "FII URCA REN",
+            "peso_ifix": 0.134,
+            "preco": 15.77,
+            "proventos": [
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-11-30",
+                    "pagamento": "2026-12-14",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-10-30",
+                    "pagamento": "2026-11-16",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-09-30",
+                    "pagamento": "2026-10-15",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-08-31",
+                    "pagamento": "2026-09-15",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-07-31",
+                    "pagamento": "2026-08-14",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-06-30",
+                    "pagamento": "2026-07-14",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-05-29",
+                    "pagamento": "2026-06-15",
+                    "valor": 0.29
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-04-30",
+                    "pagamento": "2026-05-15",
+                    "valor": 0.3
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-03-31",
+                    "pagamento": "2026-04-15",
+                    "valor": 0.35
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-02-27",
+                    "pagamento": "2026-03-13",
+                    "valor": 0.35
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2026-01-30",
+                    "pagamento": "2026-02-13",
+                    "valor": 0.35
+                },
+                {
+                    "tipo": "rendimento",
+                    "data_com": "2025-12-30",
+                    "pagamento": "2026-01-15",
+                    "valor": 0.35
+                }
+            ]
+        },
+        {
             "ticker": "OUJP11",
             "isin": "BROUJPCTF006",
             "nome": "FII OURI JPP",
-            "peso_ifix": 0.134,
+            "peso_ifix": 0.133,
             "preco": 56.2,
             "proventos": [
                 {
@@ -7315,7 +7315,7 @@
             "ticker": "HSAF11",
             "isin": "BRHSAFCTF004",
             "nome": "FII HSI CRI",
-            "peso_ifix": 0.132,
+            "peso_ifix": 0.131,
             "preco": 71.55,
             "proventos": [
                 {
@@ -7477,7 +7477,7 @@
             "ticker": "SPXS11",
             "isin": "BRSPXSCTF002",
             "nome": "FII SPX SYN",
-            "peso_ifix": 0.106,
+            "peso_ifix": 0.105,
             "preco": 7.26,
             "proventos": [
                 {
@@ -7558,7 +7558,7 @@
             "ticker": "CACR11",
             "isin": "BRCACRCTF004",
             "nome": "CARTESIA FII",
-            "peso_ifix": 0.032,
+            "peso_ifix": 0.03,
             "preco": 8.5,
             "proventos": [
                 {
